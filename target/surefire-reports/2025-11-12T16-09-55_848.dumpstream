@@ -1,0 +1,5 @@
+# Created at 2025-11-12T16:09:56.115
+Boot Manifest-JAR contains absolute paths in classpath 'E:\kubernetes\hackathon-usecase-main\order-service\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
